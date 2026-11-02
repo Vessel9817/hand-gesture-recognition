@@ -36,8 +36,8 @@ is [hand gesture categorization][hand gesture models].
    curl -o "./models/pose_landmarker.task" https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_heavy/float16/latest/pose_landmarker_heavy.task
    ```
 
-   Newer [hand][hand models], [face][face models]
-   or [full-body models][pose models] may be available in the future.
+   Newer [hand models][hand models], [face models][face models]
+   or [pose models][pose models] may be available in the future.
 
 1. Create a virtual environment:
 
@@ -81,12 +81,24 @@ is [hand gesture categorization][hand gesture models].
 
 ## Custom Models
 
-See MediaPipe's [custom hand gesture recognition][custom models] sample
-for how to create a custom model. The same principles apply to models in general.
+See what can be [customized][custom models].
+See also MediaPipe's [custom hand gesture recognition][custom hand models]
+sample for how to create a custom model. The same principles apply to models
+in general.
+
+## Caveats
+
+This project processes and visualizes raw data points. As such, extra work
+may be required to group the data for integration with other applications,
+such as [OpenVR][openvr] or [VRCFaceTracking][vrcft].
+
+- 1 tracker is used, your webcam. Multiple trackers aren't natively supported.
+- MediaPipe is a recent technology and doesn't currently have feet tracking
+  models.
 
 ## Contributing
 
-See: [CONTRIBUTING.md](CONTRIBUTING.md)
+See our [contributing guide](CONTRIBUTING.md).
 
 ## Privacy
 
@@ -108,4 +120,7 @@ is in part based on. Individual files contain more specific attributions.
 [face models]: https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker#models
 [pose models]: https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker#models
 [hand gesture models]: https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer#models
-[custom models]: https://ai.google.dev/edge/mediapipe/solutions/customization/gesture_recognizer
+[custom hand models]: https://ai.google.dev/edge/mediapipe/solutions/customization/gesture_recognizer
+[custom models]: https://developers.google.com/edge/mediapipe/solutions/guide#available_solutions
+[openvr]: https://github.com/ValveSoftware/openvr
+[vrcft]: https://github.com/benaclejames/VRCFaceTracking
