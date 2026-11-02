@@ -88,6 +88,10 @@ for how to create a custom model. The same principles apply to models in general
 
 See: [CONTRIBUTING.md](CONTRIBUTING.md)
 
+## Privacy
+
+See our [privacy policy](PRIVACY.md).
+
 ## License
 
 This project is licensed under the `AGPL-3.0-or-later` License - see
